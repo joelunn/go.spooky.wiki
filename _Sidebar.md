@@ -1,3 +1,3 @@
 * System Requirements
-* Server setup
+* [Server Setup](https://github.com/joelunn/go.spooky/wiki/Server-Setup)
 * Client setup
